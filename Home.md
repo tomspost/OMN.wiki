@@ -6,9 +6,11 @@ This content needs to be taken off my blog and added to the wiki in neutral voic
 
 For testing we have embeds on these sites:
 [http://hamishcampbell.com](http://hamishcampbell.com)
+
 [http://www.loveitorloseit.info](http://www.loveitorloseit.info)
-[http://visionon.tv](http://visionon.tv)
+
 [http://visionon.tv](http://visionon.tv)
 
+[http://richardhering.com](http://richardhering.com)
 
 
