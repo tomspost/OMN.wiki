@@ -12,6 +12,12 @@ For testing we have embeds on these sites:
 
 * [http://visionon.tv](http://visionon.tv)
 
-* [http://richardhering.com](http://richardhering.com)
+* [http://streetreporter.org](http://streetreporter.org)
+
+* [http://ethoelisney.uk/](http://ethoelisney.uk/)
+
+* [http://activisttech.org](http://activisttech.org)
+
+* [http://openworlds.info](http://openworlds.info)
 
 
