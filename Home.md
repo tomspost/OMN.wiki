@@ -8,6 +8,8 @@ https://opensource.guide/
 
 For testing we have embeds on these sites:
 
+* http://www.undercurrents.org
+
 * http://solutionzone.org.uk
 
 * [http://hamishcampbell.com](http://hamishcampbell.com)
