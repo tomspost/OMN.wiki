@@ -8,6 +8,8 @@ https://opensource.guide/
 
 For testing we have embeds on these sites:
 
+* http://sewtosay.blogspot.co.uk
+
 * http://www.undercurrents.org
 
 * http://solutionzone.org.uk
