@@ -8,6 +8,8 @@ https://opensource.guide/
 
 For testing we have embeds on these sites:
 
+* http://solutionzone.org.uk
+
 * [http://hamishcampbell.com](http://hamishcampbell.com)
 
 * [http://www.loveitorloseit.info](http://www.loveitorloseit.info)
