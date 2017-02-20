@@ -6,7 +6,7 @@ This content needs to be taken off my blog and added to the wiki in neutral voic
 
 https://opensource.guide/
 
-For testing we have embeds on these sites:
+For "soft rollout" we have embeds on these sites:
 
 * http://sewtosay.blogspot.co.uk
 
@@ -27,5 +27,7 @@ For testing we have embeds on these sites:
 * [http://openworlds.info](http://openworlds.info)
 
 * http://www.undercurrents.org
+
+Hard launch and full roll out coming in the summer.
 
 
