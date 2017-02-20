@@ -10,8 +10,6 @@ For testing we have embeds on these sites:
 
 * http://sewtosay.blogspot.co.uk
 
-* http://www.undercurrents.org
-
 * http://solutionzone.org.uk
 
 * [http://hamishcampbell.com](http://hamishcampbell.com)
@@ -27,5 +25,7 @@ For testing we have embeds on these sites:
 * [http://activisttech.org](http://activisttech.org)
 
 * [http://openworlds.info](http://openworlds.info)
+
+* http://www.undercurrents.org
 
 
