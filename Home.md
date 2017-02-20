@@ -1,4 +1,4 @@
-Welcome to the OMN wiki
+Welcome to the OMN node wiki
 
 Surgest [RSS](RSS) feeds to add to the soft rollout node/site
 
