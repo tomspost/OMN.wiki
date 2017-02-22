@@ -5,6 +5,7 @@ Surgest [RSS](RSS) feeds to add to the soft rollout node/site
 This content needs to be taken off my blog and added to the wiki in neutral voice [LINK](hamishcampbell.com/en/navigate?p_p_id=148_INSTANCE_2TwY&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_pos=2&p_p_col_count=4&p_r_p_564233524_resetCur=true&p_r_p_564233524_tag=omn)
 
 https://opensource.guide/
+http://buff.ly/2ln2cDI
 
 For "soft rollout" we have embeds on these sites:
 
