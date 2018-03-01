@@ -32,4 +32,6 @@ For "soft rollout" we have embeds on these sites:
 
 Hard launch and full roll out coming in the summer.
 
+[http://www.realitycheckuganda.com/](http://www.realitycheckuganda.com/)
+
 
